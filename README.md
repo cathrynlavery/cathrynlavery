@@ -10,6 +10,20 @@
 
 I spent years hiring developers to build my ideas. Now I build them myself using Claude Code, Codex, and learning more every day.
 
+## The one you can hold
+
+<a href="https://bestself.co/products/helm?utm_source=github&utm_medium=profile_readme&utm_campaign=cathryn_github&utm_content=helm_photo"><img src="assets/helm.jpg" alt="A hand holding Helm, a solid brass disc with a black face" width="300" align="right" /></a>
+
+**[Helm](https://bestself.co/products/helm?utm_source=github&utm_medium=profile_readme&utm_campaign=cathryn_github&utm_content=helm_name)** is a solid brass key for your phone, made by BestSelf. Pick the apps that pull you away and start a session. They stay locked until you get up and tap your Helm again. Calls and everything else keep working.
+
+It's also an alarm only your Helm turns off, so you get up instead of scrolling. Helm for Mac does the same for the sites and apps on your computer. So it's a phone blocker, an alarm clock and a Mac focus tool in one. There's no battery to charge, and the phone app has no subscription.
+
+- **[Get Helm](https://bestself.co/products/helm?utm_source=github&utm_medium=profile_readme&utm_campaign=cathryn_github&utm_content=helm_buy)**: free US shipping, 30-day returns
+- **[Helm for Mac](https://helm.bestself.co/desktop?utm_source=github&utm_medium=profile_readme&utm_campaign=cathryn_github&utm_content=helm_mac)**: 14-day free trial, macOS 14 or later
+- **[Focus Stack](https://focus.bestself.co/?utm_source=github&utm_medium=profile_readme&utm_campaign=cathryn_github&utm_content=focus_stack)**: five focus playbooks and browser tools, free with every Helm
+
+<br clear="right" />
+
 ## What I've built
 
 <!-- When Diagram Design gains a type, update this count, the diagram-design GitHub About description, and diagramdesign.dev. The diagram-design README and current docs are checked against shipped type references in CI. -->
