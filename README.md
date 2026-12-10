@@ -10,6 +10,16 @@
 
 I spent years hiring developers to build my ideas. Now I build them myself using Claude Code, Codex, and learning more every day.
 
+## Helm
+
+<p align="center">
+  <a href="https://helm.bestself.co/?utm_source=github&utm_medium=profile&utm_campaign=cathrynlavery_readme"><img src="assets/helm.jpg" alt="Helm on every screen: Helm for Mac blocking youtube.com on a MacBook, the Helm alarm on an iPhone, a Deep Work session on an Android phone, and the brass Helm in front." width="420" /></a>
+</p>
+
+**[Helm](https://helm.bestself.co/?utm_source=github&utm_medium=profile&utm_campaign=cathrynlavery_readme)** is a solid brass key that locks the apps you pick until you get up and tap it. It's also an alarm only your Helm turns off, and Helm for Mac covers your computer too.
+
+👉 **[Get Helm →](https://helm.bestself.co/?utm_source=github&utm_medium=profile&utm_campaign=cathrynlavery_readme)**
+
 ## What I've built
 
 <!-- When Diagram Design gains a type, update this count, the diagram-design GitHub About description, and diagramdesign.dev. The diagram-design README and current docs are checked against shipped type references in CI. -->
